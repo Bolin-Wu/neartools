@@ -1,5 +1,8 @@
 # neartools 1.2.0
 
+* Added `get_pseudo_id()` to extract unique participant IDs across one or more data frames and generate a reproducible pseudonymous ID mapping table (with optional `.rds` key export).
+* Added `get_pseudo_df()` to replace original IDs with pseudonymous IDs for a single data frame or a named list of data frames, with built-in row-count and match-completeness checks.
+
 # neartools 1.1.2
 
 * Updated `get_vars_by_pattern()`:
