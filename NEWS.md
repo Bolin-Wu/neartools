@@ -1,3 +1,5 @@
+# neartools 1.2.0
+
 # neartools 1.1.2
 
 * Updated `get_vars_by_pattern()`:
