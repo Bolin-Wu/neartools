@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/Bolin-Wu/neartools/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/Bolin-Wu/neartools/blob/v1.2.0/DESCRIPTION)
 
 Wu B (2026). *neartools: Useful Tools for Daily NEAR Work Tasks*. R
 package version 1.2.0, <https://github.com/Bolin-Wu/neartools>.
