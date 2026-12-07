@@ -68,9 +68,10 @@ export_sav_to_csv(target_dir = "path/to/spss_files")
 
 ``` r
 
-library(neartools)
+w1 <- data.frame(unikt_nr = c(101, 102, 103, NA), age = c(65, 70, 72, 68))
+w2 <- data.frame(unikt_nr = c(102, 103, 104), age = c(75, 77, 80))
 
-waves <- list(W1 = df_w1, W2 = df_w2)
+waves <- list(W1 = w1, W2 = w2)
 
 # 1. Generate and save the restricted ID key
 id_map <- get_pseudo_id(
