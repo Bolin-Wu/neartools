@@ -15,7 +15,7 @@ get_vars_by_pattern(dataset_pattern = "", var_pattern = NULL)
 - dataset_pattern:
 
   A string containing a regular expression to match the names of the
-  datasets in the global environment. Use \`dataset_pattern = ""\` (the
+  datasets in the global environment. Use `dataset_pattern = ""` (the
   default) to search all objects. For more information on supported
   regular expressions, see [R's regex
   documentation](https://stat.ethz.ch/R-manual/R-devel/library/base/help/regex.html).

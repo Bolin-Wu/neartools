@@ -64,6 +64,27 @@ export_sav_to_csv(target_dir = "path/to/spss_files")
   [`get_label_df()`](https://bolin-wu.github.io/neartools/reference/get_label_df.md)
   creates a tidy tibble of variable labels and types.
 
+4.  Pseudonymous ID Generation
+
+``` r
+
+library(neartools)
+
+waves <- list(W1 = df_w1, W2 = df_w2)
+
+# 1. Generate and save the restricted ID key
+id_map <- get_pseudo_id(
+  data = waves,
+  id_col = "unikt_nr",
+  prefix = "proj76_",
+  seed = 20261203,
+  save_path = "restricted/id_key.rds"
+)
+
+# 2. Replace original IDs across all waves
+waves_anon <- get_pseudo_df(waves, id_map)
+```
+
 ## Template Generation
 
 Generate standardized R Markdown templates for HTML, PDF, or Word

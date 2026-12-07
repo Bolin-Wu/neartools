@@ -28,6 +28,10 @@
   : Get labels of a dataset
 - [`get_pretty_template()`](https://bolin-wu.github.io/neartools/reference/get_pretty_template.md)
   : get_pretty_template
+- [`get_pseudo_df()`](https://bolin-wu.github.io/neartools/reference/get_pseudo_df.md)
+  : Replace Original IDs with Pseudonymous IDs
+- [`get_pseudo_id()`](https://bolin-wu.github.io/neartools/reference/get_pseudo_id.md)
+  : Generate a Pseudonymous ID Mapping Table
 - [`get_unique_join()`](https://bolin-wu.github.io/neartools/reference/get_unique_join.md)
   : Get the unique join of two tables
 - [`get_vars_by_pattern()`](https://bolin-wu.github.io/neartools/reference/get_vars_by_pattern.md)

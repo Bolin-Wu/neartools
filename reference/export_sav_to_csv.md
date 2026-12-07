@@ -22,7 +22,7 @@ export_sav_to_csv(data_folder_name, db_name, out_dir = NULL)
 - db_name:
 
   The name of specific database's folder, which is located in
-  \`data_folder_name\`.
+  `data_folder_name`.
 
 - out_dir:
 
@@ -36,8 +36,8 @@ storing all the transformed csv files.
 
 ## Details
 
-Assume you have a bunch of \`.sav\` files current working directory:
-"original_data/SNAC-K". You may want to transform them to \`.csv\` files
+Assume you have a bunch of `.sav` files current working directory:
+"original_data/SNAC-K". You may want to transform them to `.csv` files
 so that they can be recognized by Maelstrom harmonization package.
 
 After running this function, there should be a new folder "csv_format"
@@ -45,7 +45,7 @@ storing the transformed SNAC-K csv files at "original_data/SNAC-K".
 
 ## Note
 
-Please make sure that the \`original_data\` folder is in your current
+Please make sure that the `original_data` folder is in your current
 working directory.
 
 ## Examples

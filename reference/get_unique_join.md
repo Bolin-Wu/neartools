@@ -21,8 +21,7 @@ get_unique_join(tibble_names, join_type, by_cols)
 
 - by_cols:
 
-  It should include the columns in a format that
-  \`[`join_by`](https://dplyr.tidyverse.org/reference/join_by.html)\`
+  It should include the columns in a format that `[dplyr::join_by()]`
   can interpret.
 
 ## Value
@@ -48,8 +47,8 @@ There are overlapping of both participants and variables. In addition,
 for the same participant and same variable, some are NA in one file
 whereas not NA in the other file. If only using a join function, the
 common columns will be separated to '.x' and '.y'. And we have to use
-`coalesce` to pick one without NA. And then we delete the '.x' and '.y'
-columns.
+`coalesce()` to pick one without NA. And then we delete the '.x' and
+'.y' columns.
 
 To avoid repetitive work, Bolin wrote this function to integrate
 information from different data files.
