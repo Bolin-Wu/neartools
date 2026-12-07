@@ -3,7 +3,7 @@
 #' During work, many times we receive SPSS or STATA data files with labels. This function is to extract the labels from the read-in data, turn them in tibble format.
 #' This can help us to inspect data more conveniently.
 #'
-#' @param df_w_label A data set with labels. One can read SPSS or STATA files with \code{haven} package.
+#' @param df_w_label A data set with labels. One can read SPSS or STATA files with `haven` package.
 #' @importFrom sjlabelled get_label
 #' @importFrom glue glue
 #' @importFrom tidyr pivot_longer

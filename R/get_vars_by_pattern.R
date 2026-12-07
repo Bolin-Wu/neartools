@@ -6,7 +6,7 @@
 #' @param dataset_pattern A string containing a regular expression to match the names of
 #'   the datasets in the global environment. Use `dataset_pattern = ""` (the default) to
 #'   search all objects. For more information on supported regular expressions, see
-#'   \href{https://stat.ethz.ch/R-manual/R-devel/library/base/help/regex.html}{R's regex documentation}.
+#'   [R's regex documentation](https://stat.ethz.ch/R-manual/R-devel/library/base/help/regex.html).
 #' @param var_pattern A string containing a regular expression to match the variable
 #'   names within those datasets.
 #'

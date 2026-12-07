@@ -8,16 +8,16 @@
 #' @param data_dir The folder storing data files.
 #' @param file_type The data file type. Options could be 'sav' or 'dta', 'csv', 'Rdata' or 'rds'. Default is 'all'.
 #' \itemize{
-#'   \item sav uses \code{read_sav()} from 'haven' package.
-#'   \item dta uses \code{read_dta()} from 'haven' package.
-#'   \item csv uses \code{read.csv()} from 'utils' package.
-#'   \item xlsx uses \code{read_excel()} from 'readxl' package.
-#'   \item Rdata and rds uses \code{readRDS()} and \code{load()} from R base.
+#'   \item sav uses `read_sav()` from 'haven' package.
+#'   \item dta uses `read_dta()` from 'haven' package.
+#'   \item csv uses `read.csv()` from 'utils' package.
+#'   \item xlsx uses `read_excel()` from 'readxl' package.
+#'   \item Rdata and rds uses `readRDS()` and `load()` from R base.
 #'   \item The default 'all' imports all five kinds of data.
 #' }
 #' @note
-#' * \code{here} function is a fast and neat way of defining data directory `data_dir`.
-#' * Be careful when importing the csv files. It could be messy since this function just uses default parameters of \code{read.csv()}.
+#' * `here` function is a fast and neat way of defining data directory `data_dir`.
+#' * Be careful when importing the csv files. It could be messy since this function just uses default parameters of `read.csv()`.
 #' * For 'Rdata' files, it can read 'Rdata', 'RData', "rdata".
 #' * For 'Rds' files, it can read 'Rds' or 'rds'.
 #'

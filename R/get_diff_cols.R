@@ -3,7 +3,7 @@
 #' When we received data files, some rows contain duplicated IDs. This is a problem as ID should be unique.
 #' This function finds the columns with different values by comparing the two records with the same ID.
 #' \itemize{
-#'   \item It is useful for deciding which row to keep when we find there are two duplicated IDs (e.g. after using \code{get_dup_id()}.
+#'   \item It is useful for deciding which row to keep when we find there are two duplicated IDs (e.g. after using `get_dup_id()`.
 #'   \item This function conquers the problem 'NA' values when comparing the columns with the basic logical operators, e.g '==' and '!='. By default, they return 'NA' as long as there is any 'NA' value in the columns. However, we also want to know if the columns that one record gives "NA" and the other has values.
 #' }
 #'

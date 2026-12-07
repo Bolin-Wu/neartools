@@ -8,7 +8,7 @@ get_vars_by_pattern(dataset_pattern = "", var_pattern = NULL)
 }
 \arguments{
 \item{dataset_pattern}{A string containing a regular expression to match the names of
-the datasets in the global environment. Use `dataset_pattern = ""` (the default) to
+the datasets in the global environment. Use \code{dataset_pattern = ""} (the default) to
 search all objects. For more information on supported regular expressions, see
 \href{https://stat.ethz.ch/R-manual/R-devel/library/base/help/regex.html}{R's regex documentation}.}
 
@@ -17,7 +17,7 @@ names within those datasets.}
 }
 \value{
 A named list where each element name is a dataset and the value is a
-  character vector of matching variable names. Returns NULL if no datasets match.
+character vector of matching variable names. Returns NULL if no datasets match.
 }
 \description{
 This function searches for specific variable names (columns) across multiple data frames

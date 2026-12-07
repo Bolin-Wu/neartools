@@ -11,8 +11,8 @@ get_all_colnames(df_name = NULL)
 }
 \value{
 A list with two elements:
-  \item{metadata}{A tibble of files' names, index and variables' names, labels and their missing values' percentage.}
-  \item{n_files}{A tibble of column number for each data file.}
+\item{metadata}{A tibble of files' names, index and variables' names, labels and their missing values' percentage.}
+\item{n_files}{A tibble of column number for each data file.}
 }
 \description{
 This functions gathers columns of several data files to examine them all together.

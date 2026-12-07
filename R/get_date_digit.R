@@ -14,7 +14,7 @@
 #' @details Given a data frame, strings containing ID and date columns' name, and required digits, users can find the observations with wrong digits.
 #' For the dates with required digits, we can further check if they have required numbers, which in most cases should be "1" or "2" for eight-digit numbers.
 #'
-#' The \code{date_string} argument should lead to a unique date column. This function only supports inspect one date column at one time.
+#' The `date_string` argument should lead to a unique date column. This function only supports inspect one date column at one time.
 #'
 #'
 #' @import tibble

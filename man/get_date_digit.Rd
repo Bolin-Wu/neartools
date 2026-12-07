@@ -25,9 +25,9 @@ get_date_digit(
 }
 \value{
 A list with three elements:
-  \item{count_digit}{A tibble of ID, date and date's digits.}
-  \item{wrong_digit}{A tibble of dates that do not have required digits.}
-  \item{leading_digit}{A tibble of dates with required digits and their leading number.}
+\item{count_digit}{A tibble of ID, date and date's digits.}
+\item{wrong_digit}{A tibble of dates that do not have required digits.}
+\item{leading_digit}{A tibble of dates with required digits and their leading number.}
 }
 \description{
 When we received files with date variables, sometimes they are not in good 'date' format. Instead, they might be in pure numeric values with different digits.

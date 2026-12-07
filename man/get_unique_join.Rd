@@ -11,7 +11,7 @@ get_unique_join(tibble_names, join_type, by_cols)
 
 \item{join_type}{It should be one of 'full_join', 'left_join', 'inner_join'.}
 
-\item{by_cols}{It should include the columns in a format that `\code{\link[dplyr]{join_by}}` can interpret.}
+\item{by_cols}{It should include the columns in a format that \verb{[dplyr::join_by()]} can interpret.}
 }
 \value{
 A tibble contains unique columns to record non-NA values for identical columns of two tables.
@@ -25,14 +25,14 @@ from different sources.
 
 For example, for physician variables, there are 3 files:
 \itemize{
-  \item All wave 3 participants.
-  \item Only cohort 1's follow-up at wave 3.
-  \item Only cohort 2's baseline.
+\item All wave 3 participants.
+\item Only cohort 1's follow-up at wave 3.
+\item Only cohort 2's baseline.
 }
 
 There are overlapping of both participants and variables.
 In addition, for the same participant and same variable, some are NA in one file whereas not NA in the other file.
-If only using a join function, the common columns will be separated to '.x' and '.y'. And we have to use \code{\link{coalesce}} to pick one without NA. And then we delete the '.x' and '.y'  columns.
+If only using a join function, the common columns will be separated to '.x' and '.y'. And we have to use \code{\link[=coalesce]{coalesce()}} to pick one without NA. And then we delete the '.x' and '.y'  columns.
 
 To avoid repetitive work, Bolin wrote this function to integrate information from different data files.
 }

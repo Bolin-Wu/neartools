@@ -4,7 +4,7 @@
 #' @param subDir Name of the folder where rmd file will be created. Remember to connect sub-dir names with '/'. By default it is 'rmd'.
 #' @param open Should the file be opened after being created
 #' @param output_file The output file's type. It could be "word", "pdf" or "html", by default it is "word"
-#' @param ... Arguments to be passed to \link[usethis]{use_template}
+#' @param ... Arguments to be passed to [use_template][usethis::use_template]
 #' @importFrom usethis use_template
 #' @importFrom here here
 #' @examples
