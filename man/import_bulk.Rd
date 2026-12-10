@@ -2,53 +2,72 @@
 % Please edit documentation in R/import_bulk.R
 \name{import_bulk}
 \alias{import_bulk}
-\title{Bulk import SPSS(sav) and STATA(dta), MS Excel(csv) Rdata and RDS files into R}
+\title{Bulk import SPSS (sav), STATA (dta), CSV, MS Excel (xlsx), Rdata, and RDS files into R}
 \usage{
-import_bulk(data_dir = NULL, file_type = "all")
+import_bulk(
+  data_dir = NULL,
+  file_type = "all",
+  recursive = FALSE,
+  prefix_subdir = FALSE,
+  envir = .GlobalEnv
+)
 }
 \arguments{
 \item{data_dir}{The folder storing data files.}
 
-\item{file_type}{The data file type. Options could be 'sav' or 'dta', 'csv', 'Rdata' or 'rds'. Default is 'all'.
+\item{file_type}{The data file type. Options are \code{"all"}, \code{"sav"}, \code{"dta"},
+\code{"csv"}, \code{"xlsx"}, \code{"Rdata"}, or \code{"rds"}. Defaults to \code{"all"}.
 \itemize{
-\item sav uses \code{read_sav()} from 'haven' package.
-\item dta uses \code{read_dta()} from 'haven' package.
-\item csv uses \code{read.csv()} from 'utils' package.
-\item xlsx uses \code{read_excel()} from 'readxl' package.
-\item Rdata and rds uses \code{readRDS()} and \code{load()} from R base.
-\item The default 'all' imports all five kinds of data.
+\item sav uses \code{read_sav()} from the \code{haven} package.
+\item dta uses \code{read_dta()} from the \code{haven} package.
+\item csv uses \code{read.csv()} from the \code{utils} package.
+\item xlsx uses \code{read_excel()} from the \code{readxl} package.
+\item Rdata and rds use \code{load()} and \code{readRDS()} from base R.
+\item The default \code{"all"} imports all six file types.
 }}
+
+\item{recursive}{Logical. If \code{TRUE}, also searches all subfolders inside
+\code{data_dir}. Defaults to \code{FALSE}.}
+
+\item{prefix_subdir}{Logical. Only used when \code{recursive = TRUE}. If \code{TRUE},
+prepends the relative subfolder path to each imported object name (e.g.,
+\code{Betula_W1}) to distinguish files from different subfolders. If \code{FALSE}
+(default), uses only the filename and appends \verb{_1}, \verb{_2}, etc. if duplicate
+filenames exist across subfolders.}
+
+\item{envir}{Environment where imported objects are assigned. Defaults to
+\code{.GlobalEnv}.}
 }
 \value{
-Two results as follows:
-\itemize{
-\item Import SPSS files in \code{data_dir} to R global environment;
-\item List names of tables imported to R.
-}
+A list containing \code{tb_name}, a character vector of the imported object
+names (in addition to assigning the imported tables to \code{envir}).
 }
 \description{
-Many NEAR databases stroe data in SPSS or STATA and MS Excel. Therefore chances are that we need
-to import many different files at a time in R for further analysis.
-This function is to bulk import data files of types mentioned above into R environment.
+Many NEAR databases store data in SPSS, STATA, or MS Excel. This function bulk
+imports supported data files from a folder—and optionally its subfolders—into
+an R environment.
 }
 \note{
 \itemize{
-\item \code{here} function is a fast and neat way of defining data directory \code{data_dir}.
-\item Be careful when importing the csv files. It could be messy since this function just uses default parameters of \code{read.csv()}.
-\item For 'Rdata' files, it can read 'Rdata', 'RData', "rdata".
-\item For 'Rds' files, it can read 'Rds' or 'rds'.
+\item \code{here::here()} is a convenient way to construct \code{data_dir}.
+\item Be careful when importing CSV files, as this function uses the default
+parameters of \code{read.csv()}.
+\item File extension matching is case-insensitive (e.g., \code{.Rdata}, \code{.RData},
+\code{.rdata}, \code{.Rds}, \code{.rds}).
 }
 }
 \examples{
 \dontrun{
-# Assume the data files are in path:'data/raw/SNAC-K'
-db_dir <- here("data", "raw", "SNAC-K")
+db_dir <- here::here("data", "raw", "SNAC-K")
 
-# this import all csv, sav and dta files in the 'db_dir'
+# Import all supported files in db_dir only
 import_bulk(data_dir = db_dir)
 
-# this import only a specific type files
-import_bulk(data_dir = db_dir, file_type = "sav")
+# Import all supported files in db_dir and all subfolders
+import_bulk(data_dir = db_dir, recursive = TRUE)
+
+# Include subfolder names in object names (e.g., Betula_B_p076_W1)
+import_bulk(data_dir = db_dir, file_type = "xlsx", recursive = TRUE, prefix_subdir = TRUE)
 }
 
 }
