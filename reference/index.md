@@ -37,5 +37,5 @@
 - [`get_vars_by_pattern()`](https://bolin-wu.github.io/neartools/reference/get_vars_by_pattern.md)
   : Find variables matching a pattern across multiple datasets
 - [`import_bulk()`](https://bolin-wu.github.io/neartools/reference/import_bulk.md)
-  : Bulk import SPSS(sav) and STATA(dta), MS Excel(csv) Rdata and RDS
-  files into R
+  : Bulk import SPSS (sav), STATA (dta), CSV, MS Excel (xlsx), Rdata,
+  and RDS files into R
