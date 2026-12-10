@@ -20,6 +20,8 @@ You can install the development version of `neartools` from
 
 ``` r
 # install.packages("devtools")
+devtools::install_github("Bolin-Wu/neartools")
+## To repaire a broken or incomplete installation
 devtools::install_github("Bolin-Wu/neartools", force = TRUE)
 ```
 
