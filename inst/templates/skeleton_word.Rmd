@@ -44,6 +44,7 @@ neartools::fake_snack_df %>%
   add_footer_lines(glue::glue("Reference: {df_name}")) %>%
   color(part = "footer", color = "#666666") %>%
   theme_vanilla() %>%
+  bg(i = ~ Lopnr %in% c(7, 19), bg = "yellow") %>%
   autofit()  %>%
   set_table_properties(layout = "autofit", width = 0.8)# adjust this if the autofit generates too big tables
 ```
